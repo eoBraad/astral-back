@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# IDE / Rider / VS
+.idea/
+.vs/
+*.user
+*.DotSettings.user
+*.suo
+
+# Local SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Astral.Api/Astral.Api.csproj" />
+  <Project Path="Astral.Application/Astral.Application.csproj" />
+  <Project Path="Astral.Core/Astral.Core.csproj" />
+  <Project Path="Astral.Infrastructure/Astral.Infrastructure.csproj" />
+  <Project Path="Astral.Tests/Astral.Tests.csproj" />
+</Solution>
